@@ -1,0 +1,13 @@
+{
+	"name": "terraform-samples",
+	"image": "mcr.microsoft.com/devcontainers/base:trixie",
+	"runArgs": ["--name", "terraform-samples"],
+	"features": {
+		"ghcr.io/devcontainers/features/docker-in-docker:3.0.1": {
+			"version": "latest",
+			"moby": false
+		},
+		"ghcr.io/devcontainers/features/terraform:1": {}
+	},
+	"postCreateCommand": "bash ${PWD}/.devcontainer/scripts/setup.sh"
+}
